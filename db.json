@@ -1,0 +1,29 @@
+{
+  "tasks": [
+    {
+      "title": "Заказать кофе на маркетплейсе",
+      "completed": false,
+      "id": "f72c"
+    },
+    {
+      "id": "d23d",
+      "title": "Заказать салфетки",
+      "completed": false
+    },
+    {
+      "id": "740e",
+      "title": "Помыть посуду",
+      "completed": true
+    },
+    {
+      "id": "ffbe",
+      "title": "Поработать",
+      "completed": false
+    },
+    {
+      "id": "c5de",
+      "title": "Приготовить ужин",
+      "completed": false
+    }
+  ]
+}
